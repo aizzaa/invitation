@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Приглашение | Карина</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ЗАГРУЗКА -->
+
+<div id="loader">
+
+<div class="loader-content">
+
+<h1>Карина</h1>
+
+<p>19 июля 2026</p>
+
+</div>
+
+</div>
+
+<!-- МУЗЫКА -->
+
+<audio id="bgMusic" loop>
+
+<source src="assets/music.mp3" type="audio/mpeg">
+
+</audio>
+
+<!-- ПЕРВЫЙ ЭКРАН -->
+
+<section class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content right">
+        <h1 class="title">Карина</h1>
+        <p class="subtitle">Кыз узатуу</p>
+        <button id="openInvitation">Открыть приглашение</button>
+    </div>
+</section>
+
+<!-- ПРИГЛАШЕНИЕ -->
+
+<section class="invitation">
+
+<div class="container">
+
+<h2 data-aos="fade-up">
+
+Дорогой гость
+
+</h2>
+
+<p data-aos="fade-up">
+
+С большим удовольствием приглашаю Вас
+разделить со мной особенный день
+и стать частью моего праздника.
+
+</p>
+
+<p data-aos="fade-up">
+
+Буду рада провести этот день вместе с Вами.
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ТАЙМЕР -->
+
+<section class="countdown-section">
+
+<h2 data-aos="fade-up">
+
+До праздника осталось
+
+</h2>
+
+<div id="countdown">
+
+<div class="time-box">
+
+<span id="days">00</span>
+
+<p>Дней</p>
+
+</div>
+
+<div class="time-box">
+
+<span id="hours">00</span>
+
+<p>Часов</p>
+
+</div>
+
+<div class="time-box">
+
+<span id="minutes">00</span>
+
+<p>Минут</p>
+
+</div>
+
+<div class="time-box">
+
+<span id="seconds">00</span>
+
+<p>Секунд</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ГАЛЕРЕЯ -->
+
+<section class="gallery">
+
+<h2 data-aos="fade-up">
+
+Фотографии
+
+</h2>
+
+<div class="gallery-grid">
+
+<img src="assets/photo1.jpg" alt="">
+
+<img src="assets/photo2.jpg" alt="">
+
+<img src="assets/photo3.jpg" alt="">
+
+</div>
+
+</section>
+
+<!-- ЛОКАЦИЯ -->
+
+<section class="location">
+
+<h2 data-aos="fade-up">
+
+Место проведения
+
+</h2>
+
+<p data-aos="fade-up">
+
+Jannat Resort Osh
+
+</p>
+
+<a
+class="map-button"
+href="https://2gis.kg/bishkek/geo/70000001033211229"
+target="_blank">
+
+Открыть в 2GIS
+
+</a>
+
+</section>
+
+<!-- RSVP -->
+
+<section class="rsvp">
+
+<h2 data-aos="fade-up">
+
+Подтверждение присутствия
+
+</h2>
+
+<form id="rsvpForm">
+
+<input
+type="text"
+id="guestName"
+placeholder="Ваше имя и фамилия"
+required>
+
+<div class="radio-group">
+
+<label>
+
+<input
+type="radio"
+name="attendance"
+value="Обязательно приду"
+required>
+
+Обязательно приду
+
+</label>
+
+<label>
+
+<input
+type="radio"
+name="attendance"
+value="К сожалению, не смогу присутствовать">
+
+К сожалению, не смогу присутствовать
+
+</label>
+
+</div>
+
+<label>
+
+Сколько вас будет?
+
+</label>
+
+<input
+type="number"
+id="guestCount"
+value="1"
+min="1"
+required>
+
+<button type="submit">
+
+ОТПРАВИТЬ
+
+</button>
+
+</form>
+
+</section>
+
+<!-- СПАСИБО -->
+
+<section class="thanks">
+
+<h2>
+
+Спасибо ❤️
+
+</h2>
+
+<p>
+
+Буду рада видеть Вас на своём празднике
+
+</p>
+
+</section>
+
+<!-- КНОПКА МУЗЫКИ -->
+
+<button id="musicToggle">
+
+♫
+
+</button>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
